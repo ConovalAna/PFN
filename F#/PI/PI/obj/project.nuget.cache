@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "E2WXDHUq4p0LrSOhLWm+/KJd7k+Bced6USoTCo05fP0DoRKeo16d4nBty6Q4DaSEuiN/t2SUe4FPgMoszDBadQ==",
+  "success": true,
+  "projectFilePath": "L:\\facultate\\master\\sem3\\PFN\\Tema\\PI\\PI\\PI.fsproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\lvnca\\.nuget\\packages\\fsharp.core\\7.0.0\\fsharp.core.7.0.0.nupkg.sha512",
+    "C:\\Users\\lvnca\\.nuget\\packages\\mathnet.numerics\\5.0.0\\mathnet.numerics.5.0.0.nupkg.sha512"
+  ],
+  "logs": []
+}
